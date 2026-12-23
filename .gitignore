@@ -6,4 +6,6 @@ __pycache__/
 *.pyc
 .vscode/
 data/raw/
-
+data/processed/*.csv
+data/synthetic/*.csv
+models/*.pkl

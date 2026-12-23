@@ -1,0 +1,15 @@
+{
+    "model": "random_forest",
+    "threshold": 0.65,
+    "features": [
+        "gps_mismatch_m",
+        "dwell_time_sec",
+        "otp_verified",
+        "gps_accuracy_m"
+    ],
+    "validation_recall": 0.9032258064516129,
+    "validation_precision": 0.8235294117647058,
+    "validation_f1": 0.8615384615384616,
+    "validation_fpr": 0.016260162601626018,
+    "targets_met": true
+}

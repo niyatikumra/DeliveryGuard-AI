@@ -1,0 +1,5 @@
+Feature,Importance
+gps_mismatch_m,0.49908704543685073
+dwell_time_sec,0.2492811025587379
+otp_verified,0.10761540175677049
+gps_accuracy_m,0.038570433563963745

@@ -1,0 +1,2 @@
+Accuracy,Precision,Recall,F1,Average_Precision,False_Positive_Rate,Fraud_Detected,Fraud_Missed,Wrongly_Flagged
+0.98,0.8275862068965517,0.935064935064935,0.8780487804878049,0.9572133750667485,0.016251354279523293,144,10,30
